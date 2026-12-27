@@ -1,70 +1,30 @@
-# Fyle-Web-Dev-Project
-Web developer assignment
-Project Overview
-This project is a responsive webpage designed to showcase an agency's services, achievements, projects, and client testimonials. The webpage is built using HTML, CSS, JavaScript, and various external libraries such as Bootstrap and Swiper.js.
-Section Descriptions
-1. Head Section
-Purpose: This section includes meta information about the document, links to external CSS stylesheets, fonts, and the document's title.
-Contents:
-    Character set definition (UTF-8).
-    Meta tag for responsive design.
-    Links to Bootstrap CSS, Google Fonts, a local CSS file (styles.css), Swiper.js CSS, and a favicon.
+# Fyle
 
+Websites for small businesses. Write one line about a business and see a website for it straight away. Edit it, download it, or ask the studio to finish it.
 
-3. First Page Section (<section 'class="first-page"'>)
-Purpose: This section serves as the hero section of the webpage.
-Contents:
-    A container with two sub-containers:
-    Left Container: Contains introductory text (h3 and h1 tags), a descriptive paragraph, and a "CONTACT US" button.
-    Right Container: Contains an image (hero.png).
-    A hidden popup form for contacting, which can be displayed upon triggering an event (like clicking a button).
+Fyle is a concept studio. The example businesses are made up.
 
-   
-3. Second Page Section (<section 'class="second-page"'>)
-Purpose: This section describes the services provided by the agency.
-Contents:
-    Service Heading: Contains a title (h3) and a larger heading (h1) on the left, and a descriptive paragraph on the right.
-    Slider: Utilizes Swiper.js to display various services with images, overlay text, and a "READ MORE" button linking to external pages.
+## What is on the page
 
+- **Make a website.** One line goes in. The name, city and opening time are picked out of it and used in the draft.
+- **Examples.** Ten finished drafts in a filing drawer. Point at any folder and the top of its website slides out. On a phone, tap or swipe. The arrow keys work too.
+- **Your website.** A small working site with a home section, what you offer, about, opening details and an enquiry form. Every word is editable. The editor changes colours (or takes your own), type, layout, mood, corners and the picture (or takes your own photo), and can add, hide and reorder sections. It has undo and redo, true desktop, tablet and phone widths, a full page view, and a download as one HTML file.
+- **How it works.** The visitor's own draft goes from blueprint to words to design to finished site as they scroll.
+- **What you get.** The same draft as a search result, a chat link and an enquiry in an inbox, plus this page's real load time.
+- **Start a project.** Pick services and send the request with the draft attached. The form posts to Getform.
 
-5. Container 2 Section (<section 'class="container-2"'>)
-Purpose: Highlights the reasons why the agency is the best choice.
-Contents:
-    Container Body: Includes a heading (h3), a title (h1), and a series of cards each describing a different quality (e.g., Clarified Vision & Target, High Performance).
+## The AI reader
 
-   
-5. Container 3 Section (<section 'class="container-3"'>)
-Purpose: Showcases projects completed by the agency.
-Contents:
-    Container Body: Contains two parts:
-    Left: Images of the projects.
-    Right: Descriptions of the projects, which correspond to the images on the left.
+It is optional and loads only when asked for. MiniLM runs in the browser through Transformers.js and matches the meaning of the line with 13 kinds of business. If the browser has its own language model (Chrome's Prompt API), that suggests the words too. There is no API key, and the line stays on the device.
 
-   
-7. Container 4 Section (<section 'class="container-4"'>)
-Purpose: Displays the growth and achievements of the company.
-Contents:
-    Container Body: Includes a heading (h3), a title (h1), and a series of cards each containing a statistic about the company's achievements (e.g., Satisfied Customers, Days of Operation).
+## Files
 
+| File | Job |
+| --- | --- |
+| `index.html` | The page |
+| `styles.css` | How the site looks |
+| `drafts.js` | Turns a line into a website draft |
+| `reader.js` | The optional AI reader |
+| `index.js` | The drawer, the controls and the scroll scene |
 
-7. Container 5 Section (<section 'class="container-5"'>)
-Purpose: Provides client feedback and testimonials.
-Contents:
-    Container Body: Contains a heading (h3), a title (h1), a client testimonial paragraph, and information about the client.
-
-   
-9. Footer Section (<footer 'class="container-6"'>)
-Purpose: Concludes the webpage with a footer image.
-Contents:
-    Footer Body: Contains a single image (Group 500.png).
-
-   
-9. Scripts
-Purpose: Includes JavaScript files necessary for the functionality of the webpage.
-Contents:
-    jQuery slim version.
-    Bootstrap JavaScript bundle.
-    Swiper.js JavaScript bundle.
-    A local JavaScript file (index.js).
-   
-This structure ensures a well-organized, visually appealing, and functional webpage. Each section is designed to present specific information and enhance user experience.
+Plain HTML, CSS and JavaScript, with no build step. Open `index.html`, or serve the folder with any static server.

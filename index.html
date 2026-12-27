@@ -3,320 +3,351 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-
+  <title>Fyle | Websites for small businesses</title>
+  <meta name="description" content="Fyle designs websites for small businesses. Write one line about yours and see a website for it straight away. Edit it, keep it, or have us finish it.">
+  <meta name="theme-color" content="#DCE3E5">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23FF3147' d='M3 8a3 3 0 0 1 3-3h7l3 4h10a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..800&family=Funnel+Sans:wght@400..700&display=swap">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9.3.0/swiper-bundle.min.css">
-  <link rel="shortcut icon" href="./icons/title-icon.jpg">
-  <title>Fyle Project</title>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <nav class="site-nav" id="siteNav">
-    <a href="#top" class="nav-logo">Fyle<span>.</span></a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#services" class="nav-link-item">Services</a></li>
-      <li><a href="#why-us" class="nav-link-item">Why Us</a></li>
-      <li><a href="#projects" class="nav-link-item">Projects</a></li>
-      <li><a href="#growth" class="nav-link-item">Growth</a></li>
-      <li><a href="#testimonials" class="nav-link-item">Testimonials</a></li>
-      <li><button class="nav-cta">CONTACT US</button></li>
-    </ul>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
+  <header class="nav">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M3 8a3 3 0 0 1 3-3h7l3 4h10a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z"/></svg>
+      Fyle
+    </a>
+    <button class="menu-button" type="button" id="menuButton" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <a class="nav-link" href="#draft">Your website</a>
+      <a class="nav-link" href="#how">How it works</a>
+      <a class="nav-link" href="#get">What you get</a>
+      <a class="nav-link" href="#questions">Questions</a>
+      <a class="button small" href="#start">Start a project</a>
+    </nav>
+  </header>
 
-  <section class="first-page" id="top">
-    <div class="container">
-      <div class="left-container">
-        <h3>Award Winning</h3>
-        <h1>Digital Marketing Agency</h1>
-        <p>Morbi sed lacus nec risus finibus feugiat et fermentum nibh. Pellentesque vitae ante at elit fringilla ac at purus, Morbi sed lacus nec risus finibus feugiat et fermentum</p>
-        <button>CONTACT US</button>
-      </div>
-      <div class="right-container">
-        <img src="./image/hero.png" alt="Hero-Img">
-      </div>
-    </div>
-    <div class="popup-form" id="popupForm">
-      <div class="popup-content">
-        <form action="https://getform.io/f/zazkjvzb" method="POST">
-          <h2>Talk To Us</h2>
-          <div class="work-email">
-            <input type="email" id="email" name="email" required placeholder="Work email*" autocomplete="email">
-          </div>
-          <div class="form-name">
-            <input type="text" id="fname" name="fname" required placeholder="First name*" autocomplete="given-name">
-            <input type="text" id="lname" name="lname" required placeholder="Last name*" autocomplete="family-name">
-          </div>
-          <div class="checkbox-content">
-            <input type="checkbox" id="terms" name="terms" required>
-            <label for="terms">I agree to Fyle's terms and conditions, and provide consent to send me communication.</label>
-          </div>
-          <div class="form-button">
-            <button type="submit">Submit</button>
-            <button type="button" class="close-btn" id="closeBtn">
-              Close
-            </button>
-          </div>
-        </form>        
-      </div>
-    </div>
-  </section>
-  
+  <main id="main">
 
-
-  <section class="second-page" id="services">
-    <div class="service">
-      <div class="service-heading" data-reveal>
-        <div class="service-left">
-          <h3>What we do</h3>
-          <h1>Services Provide For You</h1>
+    <section class="hero" id="top">
+      <div class="hero-top">
+        <div>
+          <h1>Websites for small businesses</h1>
+          <p class="hero-text">Tell us what you do in one line and see your website straight away. Edit it, download it for free, or have our studio finish it.</p>
         </div>
-        <div class="service-right">
-          <p>Morbi sed lacus nec risus finibus feugiat et fermentum nibh. Pellentesque vitae ante at elit fringilla ac at purus, Morbi sed lacus nec risus finibus feugiat et fermentum</p>
+        <form class="brief" id="briefForm" novalidate>
+          <label for="brief">What is your business?</label>
+          <div class="brief-row">
+            <input id="brief" name="brief" type="text" maxlength="160" autocomplete="off" placeholder="A bakery in Jaipur that opens at 5am" aria-describedby="briefStatus">
+            <button class="button" type="submit">Make my website</button>
+          </div>
+          <p class="brief-status" id="briefStatus" role="status">Add a name, a city or an opening time and we’ll use them.</p>
+        </form>
+      </div>
+
+      <div class="drawer" id="examples">
+        <div class="drawer-help">
+          <h2>Or open an example</h2>
+          <p class="for-mouse">Point at any folder and its website comes up. Click to open it.</p>
+          <p class="for-touch">Tap a folder to see its website, or swipe across to flip through. Tap again to open it.</p>
+        </div>
+        <div class="drawer-scene" id="drawerScene" role="group" aria-label="Example websites"></div>
+        <div class="drawer-front">
+          <div class="drawer-pick">
+            <button class="arrow" type="button" id="drawerBack" aria-label="Previous example"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <div class="label-card">
+              <strong id="drawerName"></strong>
+              <span id="drawerBrief"></span>
+            </div>
+            <button class="arrow" type="button" id="drawerNext" aria-label="Next example"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+          <button class="button" type="button" id="drawerOpen">See this website</button>
         </div>
       </div>
-      <div class="slider">
-        <div class="swiper-container slide-content">
-          <div class="swiper-wrapper">
-            <div class="swiper-slide">
-              <div class="slide-content-wrapper">
-                <img src="./image/1.png" alt="1st Image" class="slider-img">
-                <div class="slide-overlay">
-                  <div class="overlay-text">
-                    <img src="./image/icons/icon.png" alt="Icon">
-                    <span>WEB DEVELOPMENT</span>
-                    <p>Morbi sed lacus nec risus finibus feugiat et fermentum nibh. Pellentesque</p>
-                    <a href="https://www.fylehq.com" target="_blank"><button class="read-more-btn">READ MORE <span>&rarr;</span></button></a>
-                  </div>
-                </div>
+    </section>
+
+    <section class="draft" id="draft" aria-labelledby="draftTitle">
+      <div class="draft-head">
+        <h2 id="draftTitle" tabindex="-1">A website for <span id="draftName"></span></h2>
+        <p>Click any words on the page to rewrite them. Change everything else from the panel. You can undo any step.</p>
+      </div>
+
+      <div class="editor" id="editor">
+        <div class="editor-bar">
+          <div class="bar-group">
+            <button class="tool" type="button" id="undo" aria-label="Undo" title="Undo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+            <button class="tool" type="button" id="redo" aria-label="Redo" title="Redo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 14l5-5-5-5M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
+            <button class="tool" type="button" id="shuffle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3"/></svg>Surprise me</button>
+          </div>
+          <div class="segmented devices" role="group" aria-label="Screen size">
+            <button type="button" data-device="desktop"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/></svg>Desktop</button>
+            <button type="button" data-device="tablet"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/></svg>Tablet</button>
+            <button type="button" data-device="phone"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/></svg>Phone</button>
+          </div>
+          <div class="bar-group bar-end">
+            <button class="tool" type="button" id="openFull">Full page</button>
+            <button class="button small" type="button" id="download">Download free</button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="segmented" role="tablist" aria-label="What to change">
+            <button type="button" role="tab" id="tabLook" aria-controls="panelLook" aria-selected="true">Look</button>
+            <button type="button" role="tab" id="tabPicture" aria-controls="panelPicture" aria-selected="false" tabindex="-1">Picture</button>
+            <button type="button" role="tab" id="tabSections" aria-controls="panelSections" aria-selected="false" tabindex="-1">Sections</button>
+            <button type="button" role="tab" id="tabBusiness" aria-controls="panelBusiness" aria-selected="false" tabindex="-1">Business</button>
+          </div>
+
+          <div class="panel-body" role="tabpanel" id="panelLook" aria-labelledby="tabLook">
+            <div class="control" role="group" aria-labelledby="coloursLabel">
+              <span class="control-name" id="coloursLabel">Colours</span>
+              <div class="swatches" id="swatches"></div>
+            </div>
+            <div class="control" role="group" aria-labelledby="layoutLabel">
+              <span class="control-name" id="layoutLabel">Layout</span>
+              <div class="layouts" id="layouts">
+                <button type="button" data-layout="split" aria-label="Picture on the right"><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M4 10h16M4 16h16M4 22h9"/><rect x="26" y="5" width="18" height="22"/></svg></button>
+                <button type="button" data-layout="side" aria-label="Picture on the left"><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M28 10h16M28 16h16M28 22h9"/><rect x="4" y="5" width="18" height="22"/></svg></button>
+                <button type="button" data-layout="poster" aria-label="Picture underneath"><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M4 7h34M4 12h20"/><rect x="4" y="17" width="40" height="11"/></svg></button>
               </div>
             </div>
-            <div class="swiper-slide">
-              <div class="slide-content-wrapper">
-                <img src="./image/2.png" alt="2nd Image" class="slider-img">
-                <div class="slide-overlay">
-                  <div class="overlay-text">
-                    <img src="./image/icons/icon.png" alt="Icon">
-                    <span>WEB DEVELOPMENT</span>
-                    <p>Morbi sed lacus nec risus finibus feugiat et fermentum nibh. Pellentesque</p>
-                    <a href="https://www.fylehq.com" target="_blank"><button class="read-more-btn">READ MORE <span>&rarr;</span></button></a>
-                  </div>
-                </div>
-              </div>
+            <div class="control">
+              <label for="loud">Mood</label>
+              <input type="range" id="loud" min="0" max="100" value="40">
+              <div class="range-ends" aria-hidden="true"><span>Calm</span><span>Bold</span></div>
             </div>
-            <div class="swiper-slide">
-              <div class="slide-content-wrapper">
-                <img src="./image/3.png" alt="3rd Image" class="slider-img">
-                <div class="slide-overlay">
-                  <div class="overlay-text">
-                    <img src="./image/icons/icon.png" alt="Icon">
-                    <span>WEB DEVELOPMENT</span>
-                    <p>Morbi sed lacus nec risus finibus feugiat et fermentum nibh. Pellentesque</p>
-                    <a href="https://www.fylehq.com" target="_blank"><button class="read-more-btn">READ MORE <span>&rarr;</span></button></a>
-                  </div>
-                </div>
-              </div>
+            <div class="control">
+              <label for="corner">Corners</label>
+              <input type="range" id="corner" min="0" max="28" value="12">
+              <div class="range-ends" aria-hidden="true"><span>Sharp</span><span>Round</span></div>
             </div>
-            <div class="swiper-slide">
-              <div class="slide-content-wrapper">
-                <img src="./image/2.png" alt="4th Image" class="slider-img">
-                <div class="slide-overlay">
-                  <div class="overlay-text">
-                    <img src="./image/icons/icon.png" alt="Icon">
-                    <span>WEB DEVELOPMENT</span>
-                    <p>Morbi sed lacus nec risus finibus feugiat et fermentum nibh. Pellentesque</p>
-                    <a href="https://www.fylehq.com" target="_blank"><button class="read-more-btn">READ MORE <span>&rarr;</span></button></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="swiper-slide">
-              <div class="slide-content-wrapper">
-                <img src="./image/1.png" alt="5th Image" class="slider-img">
-                <div class="slide-overlay">
-                  <div class="overlay-text">
-                    <img src="./image/icons/icon.png" alt="Icon">
-                    <span>WEB DEVELOPMENT</span>
-                    <p>Morbi sed lacus nec risus finibus feugiat et fermentum nibh. Pellentesque</p>
-                    <a href="https://www.fylehq.com" target="_blank"><button class="read-more-btn">READ MORE <span>&rarr;</span></button></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="swiper-slide">
-              <div class="slide-content-wrapper">
-                <img src="https://picsum.photos/200/300" alt="6th Image" class="slider-img">
-                <div class="slide-overlay">
-                  <div class="overlay-text">
-                    <img src="./image/icons/icon.png" alt="Icon">
-                    <span>WEB DEVELOPMENT</span>
-                    <p>Morbi sed lacus nec risus finibus feugiat et fermentum nibh. Pellentesque</p>
-                    <a href="https://www.fylehq.com" target="_blank"><button class="read-more-btn">READ MORE <span>&rarr;</span></button></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="swiper-slide">
-              <div class="slide-content-wrapper">
-                <img src="./image/3.png" alt="7th Image" class="slider-img">
-                <div class="slide-overlay">
-                  <div class="overlay-text">
-                    <img src="./image/icons/icon.png" alt="Icon">
-                    <span>WEB DEVELOPMENT</span>
-                    <p>Morbi sed lacus nec risus finibus feugiat et fermentum nibh. Pellentesque</p>
-                    <a href="https://www.fylehq.com" target="_blank"><button class="read-more-btn">READ MORE <span>&rarr;</span></button></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="swiper-slide">
-              <div class="slide-content-wrapper">
-                <img src="./image/1.png" alt="8th Image" class="slider-img">
-                <div class="slide-overlay">
-                  <div class="overlay-text">
-                    <img src="./image/icons/icon.png" alt="Icon">
-                    <span>WEB DEVELOPMENT</span>
-                    <p>Morbi sed lacus nec risus finibus feugiat et fermentum nibh. Pellentesque</p>
-                    <a href="https://www.fylehq.com" target="_blank"><button class="read-more-btn">READ MORE <span>&rarr;</span></button></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="swiper-slide">
-              <div class="slide-content-wrapper">
-                <img src="https://picsum.photos/200/300" alt="9th Image" class="slider-img">
-                <div class="slide-overlay">
-                  <div class="overlay-text">
-                    <img src="./image/icons/icon.png" alt="Icon">
-                    <span>WEB DEVELOPMENT</span>
-                    <p>Morbi sed lacus nec risus finibus feugiat et fermentum nibh. Pellentesque</p>
-                    <a href="https://www.fylehq.com" target="_blank"><button class="read-more-btn">READ MORE <span>&rarr;</span></button></a>
-                  </div>
-                </div>
-              </div>
+            <div class="control" role="group" aria-labelledby="typeLabel">
+              <span class="control-name" id="typeLabel">Type</span>
+              <div class="types" id="types"></div>
             </div>
           </div>
-          <div class="swiper-pagination"></div>
+
+          <div class="panel-body" role="tabpanel" id="panelPicture" aria-labelledby="tabPicture" hidden>
+            <div class="control">
+              <label class="upload" id="upload">
+                <input type="file" id="photo" accept="image/*">
+                <strong>Use your own photo</strong>
+                <span>Choose one or drop it here. It stays on your device.</span>
+              </label>
+              <p class="upload-note" id="photoNote" role="status"></p>
+              <button class="text-button" type="button" id="removePhoto" hidden>Remove my photo</button>
+            </div>
+            <div class="control" role="group" aria-labelledby="picturesLabel">
+              <span class="control-name" id="picturesLabel">Or pick a drawing</span>
+              <div class="pictures" id="pictures"></div>
+            </div>
+          </div>
+
+          <div class="panel-body" role="tabpanel" id="panelSections" aria-labelledby="tabSections" hidden>
+            <p class="panel-note">Switch parts of the page on or off, and move them up or down. Press a name to jump to it.</p>
+            <ol class="sections" id="sections"></ol>
+          </div>
+
+          <div class="panel-body" role="tabpanel" id="panelBusiness" aria-labelledby="tabBusiness" hidden>
+            <p class="panel-note">This sets the first words and look. Changing it writes a new draft, and Undo brings the old one back.</p>
+            <button class="text-button" type="button" id="askModel">Not right? Let AI read your line</button>
+            <div class="reading" id="reading" role="status"></div>
+            <div class="kinds" id="kinds" role="group" aria-label="Kind of business"></div>
+          </div>
+
+          <div class="panel-end"><a class="button" href="#start" id="finishIt">Have us finish it</a></div>
+        </div>
+
+        <div class="stage">
+          <div class="window" id="window" data-device="desktop">
+            <div class="address" id="address"></div>
+            <div class="window-scroll" id="windowScroll" tabindex="0" role="region" aria-label="Your website draft">
+              <div class="fit" id="fit"><div class="fd" id="preview"></div></div>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="howTitle">
+      <div class="how-pin">
+        <div class="how-words">
+          <h2 id="howTitle">From draft to finished website</h2>
+          <p class="how-intro">What our studio does with <span data-name></span> if you ask us to finish it.</p>
+          <ol id="steps">
+            <li><button type="button"><strong>Plan the page</strong><span>We ask who visits and what they need to find. Then we agree on every block, and its order, before drawing anything.</span></button></li>
+            <li><button type="button"><strong>Write the words</strong><span>We interview you for half an hour and write the page in your voice. You check the facts while it is still plain text.</span></button></li>
+            <li><button type="button"><strong>Design the look</strong><span>Colours, type and pictures go on. You see it as a real page, not a drawing, and tell us what feels wrong.</span></button></li>
+            <li><button type="button"><strong>Build and launch</strong><span>We make it quick, fit it to phones and connect the form to your email. Try it: scroll the phone and send an enquiry.</span></button></li>
+          </ol>
+        </div>
+        <div class="pass" id="pass" data-stage="1">
+          <div class="window"><div class="window-scroll" id="passScroll"><div class="fd" id="passPreview"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="get" id="get" aria-labelledby="getTitle">
+      <h2 id="getTitle">More than a nice page</h2>
+      <p class="get-intro">A website has a job to do. Here is what <span data-name></span> would look like doing it.</p>
+      <div class="get-grid">
+        <article class="get-search">
+          <h3>People find you</h3>
+          <p>We write the title and description that show up when someone searches for what you do.</p>
+          <div class="result">
+            <span id="resultUrl"></span>
+            <strong id="resultTitle"></strong>
+            <p id="resultText"></p>
+          </div>
+        </article>
+        <article class="get-chat">
+          <h3>Your link looks good in a chat</h3>
+          <p>Send it to a customer and they see your name and picture, not a bare address.</p>
+          <div class="bubble">
+            <div class="pic" id="chatPicture"></div>
+            <strong id="chatTitle"></strong>
+            <span id="chatText"></span>
+          </div>
+        </article>
+        <article class="get-inbox">
+          <h3>Enquiries reach your inbox</h3>
+          <p>Fill in the form on your draft and watch it arrive here.</p>
+          <div class="mail" id="mail" role="status">
+            <span>New enquiry</span>
+            <strong id="mailFrom">Asha</strong>
+            <p id="mailText">Hello! Are you open this Sunday?</p>
+          </div>
+        </article>
+        <article class="get-fast">
+          <h3>It opens quickly</h3>
+          <p>We build light pages, so they work on a weak signal. This one was ready on your device in</p>
+          <strong class="big" id="readyTime">a moment</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="questions" id="questions" aria-labelledby="questionsTitle">
+      <h2 id="questionsTitle">Questions</h2>
+      <div>
+        <details open>
+          <summary>Is the draft really free?</summary>
+          <p>Yes. The download is one HTML file that opens in any browser. You can put it online yourself, and you don’t need an account.</p>
+        </details>
+        <details>
+          <summary>What is the difference between the draft and a finished website?</summary>
+          <p>The draft gives you a design and first words to react to. The finished site has your own photos, your real details, a form connected to your email and your own web address.</p>
+        </details>
+        <details>
+          <summary>What does the AI do?</summary>
+          <p>It reads your line and works out what kind of business you mean, even if you never name it. It runs inside your browser after a one-time download of about 30 MB. If your browser has a built-in writing model, that suggests the words too.</p>
+        </details>
+        <details>
+          <summary>Do you see what I type?</summary>
+          <p>Not until you send us the form below. Your line and your drafts stay in this browser.</p>
+        </details>
+        <details>
+          <summary>Can I change the website after it is finished?</summary>
+          <p>Yes. The files are yours. Choose Care below if you would rather we made the changes for you.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="start" id="start" aria-labelledby="startTitle">
+      <h2 id="startTitle">Start your website</h2>
+      <form class="start-form" action="https://getform.io/f/zazkjvzb" method="POST">
+        <fieldset>
+          <legend>What do you need?</legend>
+          <div class="services">
+            <label class="service">
+              <input type="checkbox" name="services" value="Website" checked>
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect class="k" x="4" y="8" width="40" height="32" rx="4"/><rect class="r" x="9" y="18" width="16" height="17"/><path d="M29 21h10M29 27h10M29 33h6"/></svg>
+              <strong>Website</strong><span>Planned, written, designed and put online.</span>
+            </label>
+            <label class="service">
+              <input type="checkbox" name="services" value="Online shop">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path class="r" d="M9 16h30l3 26H6z"/><path d="M16 22v-7a8 8 0 0 1 16 0v7"/></svg>
+              <strong>Online shop</strong><span>Products, payments and orders in one place.</span>
+            </label>
+            <label class="service">
+              <input type="checkbox" name="services" value="Logo and brand">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><circle class="k" cx="18" cy="19" r="13"/><rect class="r" x="21" y="21" width="22" height="22"/></svg>
+              <strong>Logo and brand</strong><span>A mark, colours and type to use everywhere.</span>
+            </label>
+            <label class="service">
+              <input type="checkbox" name="services" value="Words and photos">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect class="k" x="4" y="13" width="40" height="28" rx="4"/><rect class="k" x="16" y="7" width="16" height="8"/><circle class="r" cx="24" cy="27" r="9"/></svg>
+              <strong>Words and photos</strong><span>We interview you, write it and bring a camera.</span>
+            </label>
+            <label class="service">
+              <input type="checkbox" name="services" value="Search and social">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M31 31l12 12"/><circle class="r" cx="20" cy="20" r="14"/></svg>
+              <strong>Search and social</strong><span>Help people nearby find you online.</span>
+            </label>
+            <label class="service">
+              <input type="checkbox" name="services" value="Care">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><circle class="k" cx="24" cy="24" r="19"/><path class="t" d="M15 25l6 6 13-14"/></svg>
+              <strong>Care</strong><span>Updates, backups and small changes each month.</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="letter">
+          <label class="attach">
+            <input type="checkbox" id="attach" checked>
+            <span class="pic" id="attachPicture"></span>
+            <span>Include my draft for <strong data-name></strong></span>
+          </label>
+          <input type="hidden" name="draft" id="draftField">
+          <div class="field-pair">
+            <div class="field">
+              <label for="fname">First name</label>
+              <input type="text" id="fname" name="fname" required autocomplete="given-name">
+            </div>
+            <div class="field">
+              <label for="lname">Last name</label>
+              <input type="text" id="lname" name="lname" required autocomplete="family-name">
+            </div>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="message">Anything else we should know? (optional)</label>
+            <textarea id="message" name="message" rows="3"></textarea>
+          </div>
+          <label class="consent">
+            <input type="checkbox" name="terms" required>
+            <span>I agree to Fyle’s terms and conditions, and I’m happy to be contacted about this enquiry.</span>
+          </label>
+          <button class="button" type="submit">Send my request</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <p class="footer-name">Fyle</p>
+      <p>Websites for small businesses</p>
     </div>
-  </section>
-
-
-
-  <section class="container-2" id="why-us">
-    <div class="container-2-body">
-      <h3 data-reveal>Why Choose Us</h3>
-      <h1 data-reveal style="--reveal-delay:0.08s">Why We Are Best</h1>
-      <div class="qualities" data-reveal-group>
-        <div class="card">
-          <img src="./image/icons/1.png" alt="" class="quality-icon">
-          <h5>Clarified Vision & Target</h5>
-          <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy.</p>
-        </div>
-        <div class="card">
-          <img src="./image/icons/2.png" alt="" class="quality-icon">
-          <h5>High Performance</h5>
-          <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy.</p>
-        </div>
-        <div class="card">
-          <img src="./image/icons/3.png" alt="" class="quality-icon">
-          <h5>Maintain Security</h5>
-          <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy.</p>
-        </div>
-        <div class="card">
-          <img src="./image/icons/4.png" alt="" class="quality-icon">
-          <h5>Better Strategy & Quality</h5>
-          <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy.</p>
-        </div>
-      </div>
+    <div>
+      <nav aria-label="Footer">
+        <a href="#top">Make a website</a>
+        <a href="#how">How it works</a>
+        <a href="#get">What you get</a>
+        <a href="#questions">Questions</a>
+        <a href="#start">Start a project</a>
+      </nav>
+      <p>A concept studio, designed and built by <a href="https://adityadangi-portfolio.netlify.app/">Aditya Singh Dangi</a>. The example businesses are made up. <a href="https://github.com/Aditya-Dangi/Fyle-Assignment-Project">See the source code</a></p>
     </div>
-  </section>
-
-  <section class="container-3" id="projects">
-    <h3 data-reveal>Our Project</h3>
-    <h1 data-reveal style="--reveal-delay:0.08s">Why we are best</h1>
-    <div class="container-3-body" data-reveal style="--reveal-delay:0.16s">
-      <div class="container-3-left">
-        <img src="./image/image2.jpg" alt="Image Template 1" class="template-img" >
-        <img src="./image/image.png" alt="Image Template 2" class="template-img template-img-1">
-        <img src="./image/image3.webp" alt="Image Template 3" class="template-img template-img-1">
-      </div>
-      <div class="container-3-right">
-        <div class="template" data-image="1">
-          <h5>Genderless Kei - Japan's Hot</h5>
-          <p>Set to launch on the manufacturer's new A330neo aircraft in 2017, it's offering lots of</p>
-        </div>
-        <div class="template" data-image="2">
-          <h5>Better Strategy & Quality</h5>
-          <p>Set to launch on the manufacturer's new A330neo aircraft in 2017, it's offering lots of</p>
-        </div>
-        <div class="template" data-image="3">
-          <h5>Genderless Kei - Japan's Hot</h5>
-          <p>Set to launch on the manufacturer's new A330neo aircraft in 2017, it's offering lots of</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <section class="container-4" id="growth">
-    <div class="container-4-body">
-      <h3 data-reveal>Experts Growth</h3>
-      <h1 data-reveal style="--reveal-delay:0.08s">Our company growth</h1>
-      <div class="review" data-reveal-group>
-        <div class="review-card">
-          <img src="./icons/heart (2).png" alt="Icon Image" class="review-icons">
-          <p class="icons-count">199 +</p>
-          <p>Staticfied Customers</p>
-        </div>
-        <div class="review-card">
-          <img src="./icons/clock (3).png" alt="Icon Image" class="review-icons">
-          <p class="icons-count">1591+</p>
-          <p>Days Of Operation</p>
-        </div>
-        <div class="review-card">
-          <img src="./icons/Path 4402.png" alt="Icon Image" class="review-icons">
-          <p class="icons-count">283 +</p>
-          <p>Complete Project</p>
-        </div>
-        <div class="review-card">
-          <img src="./icons/Path 4406.png" alt="Icon Image" class="review-icons">
-          <p class="icons-count">75+</p>
-          <p>Win Awards</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="container-5" id="testimonials">
-    <div class="container-5-body">
-      <h3 data-reveal>client's feedback</h3>
-      <h1 data-reveal style="--reveal-delay:0.08s">people say's about us !</h1>
-      <div data-reveal style="--reveal-delay:0.16s">
-        <p>Jannat Tumpa The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested. Sections Bonorum et Malorum original.</p>
-        <span><img src="./image/Quotemarks-left.png" alt="Watermark Icon" class="watermark-icon"></span>
-        <span class="span1">JANNAT TUMPA</span>
-        <span class="span2">- COO, AMERIMAR ENTERPRISES, INC.</span>
-      </div>
-    </div>
-  </section>
-
-  <footer class="container-6">
-    <img src="./image/Group 500.png" alt="Footer Img">
   </footer>
 
-  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/swiper@9.3.0/swiper-bundle.min.js"></script>
+  <script src="drafts.js"></script>
+  <script src="reader.js"></script>
   <script src="index.js"></script>
 </body>
 </html>
