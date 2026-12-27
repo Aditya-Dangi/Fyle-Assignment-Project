@@ -223,7 +223,7 @@
       id: 'repair', label: 'Repairs and building',
       about: 'We look first, tell you what it needs, and then do the work. No job is left half finished.',
       examples: ['a plumber', 'an electrician', 'I repair phones and watches', 'a car mechanic', 'house cleaning', 'a builder renovating homes', 'we fix broken things'],
-      words: ['plumber', 'plumbing', 'electrician', 'repair', 'repairs', 'builder', 'building', 'construction', 'mechanic', 'garage', 'cleaning', 'cleaner', 'carpenter', 'painter', 'interior', 'architect', 'car', 'bike', 'laundry'],
+      words: ['plumber', 'plumbing', 'electrician', 'repair', 'repairs', 'builder', 'building', 'construction', 'mechanic', 'garage', 'cleaning', 'cleaner', 'carpenter', 'painter', 'interior', 'architect', 'car', 'cars', 'bike', 'bikes', 'bicycle', 'bicycles', 'fix', 'fixes', 'mend', 'mends', 'mending', 'servicing', 'laundry'],
       names: ['Tight Fit', 'Steady Ladder', 'Fixed Up', 'Spare Fuse'], palette: 8, font: 2, layout: 'side',
       timed: 'On the job by {time}.', placed: 'Fixed fast in {place}.', plain: ['Fixed properly.', 'We turn up.'],
       items: [['Something broke', 'Send a photo and we will say what it needs.'], ['Something new', 'Measured, agreed and built.'], ['Keep it going', 'A yearly look so it does not break again.']],

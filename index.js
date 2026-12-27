@@ -76,10 +76,8 @@
 
   /* ---------- Files ---------- */
 
-  const FOLDER_COLOURS = [
-    ['#F4CF7B', '#14181C'], ['#2F55E0', '#FFFFFF'], ['#F9B4CF', '#14181C'],
-    ['#0E6B4A', '#FFFFFF'], ['#FF8A3D', '#14181C']
-  ];
+  // The folder colours belong to the theme, so they change with it.
+  const FOLDER_COLOURS = [1, 2, 3, 4, 5].map((n) => [`var(--f${n})`, `var(--f${n}t)`]);
 
   const SAMPLES = [
     ['Dentist', 'A children’s dentist in Delhi called Milk Teeth'],
@@ -749,7 +747,7 @@
     const intro = document.createElement('p');
     intro.textContent = draft.trade === 'general'
       ? 'The AI wasn’t sure. These came closest, or you can pick one below.'
-      : 'Closest matches, by meaning:';
+      : 'Closest matches, by meaning and words:';
     reading.append(intro);
     draft.reading.ranked.forEach(({ trade, score }) => {
       const row = document.createElement('div');
@@ -983,6 +981,113 @@
       $('menuButton').focus();
     }
   });
+
+  /* ---------- Themes ---------- */
+
+  const THEMES = {
+    light: 'Light', dark: 'Dark', beige: 'Beige', brown: 'Brown', nordic: 'Nordic', contrast: 'Contrast', system: 'System'
+  };
+  const THEME_STORE = 'fyle-theme';
+  const page = document.documentElement;
+  const themeButton = $('themeButton');
+  const themeMenu = $('themeMenu');
+  const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+  let themeChoice = 'system';
+  let wipe = null;
+  try {
+    const saved = localStorage.getItem(THEME_STORE);
+    if (Object.hasOwn(THEMES, saved)) themeChoice = saved;
+  } catch (error) { /* Storage is off, so follow the device. */ }
+
+  const themeItems = Object.entries(THEMES).map(([id, label]) => {
+    const item = document.createElement('button');
+    const dot = document.createElement('span');
+    item.type = 'button';
+    item.setAttribute('role', 'menuitemradio');
+    item.tabIndex = -1;
+    dot.className = 'theme-dot';
+    if (id !== 'system') dot.dataset.theme = id;
+    item.append(dot, label);
+    item.addEventListener('click', (event) => {
+      const box = themeButton.getBoundingClientRect();
+      // The keyboard sends clicks with no pointer position, so start from the button.
+      const from = event.detail === 0
+        ? [box.left + box.width / 2, box.top + box.height / 2]
+        : [event.clientX, event.clientY];
+      themeChoice = id;
+      try { localStorage.setItem(THEME_STORE, id); } catch (error) { /* It lasts for this visit. */ }
+      openThemes(false);
+      themeButton.focus({ preventScroll: true });
+      applyTheme(from);
+    });
+    themeMenu.append(item);
+    return item;
+  });
+
+  function paintTheme(theme) {
+    page.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]').content =
+      getComputedStyle(page).getPropertyValue('--ground').trim();
+  }
+
+  function applyTheme(from) {
+    const theme = themeChoice === 'system' ? (systemDark.matches ? 'dark' : 'light') : themeChoice;
+    themeButton.setAttribute('aria-label', `Change theme, now ${THEMES[themeChoice]}`);
+    themeItems.forEach((item, i) => item.setAttribute('aria-checked', Object.keys(THEMES)[i] === themeChoice));
+    if (page.dataset.theme === theme || calm.matches || !from) {
+      paintTheme(theme);
+    } else if (document.startViewTransition) {
+      const [x, y] = from;
+      const reach = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+      const change = document.startViewTransition(() => {
+        page.classList.add('theme-wipe');
+        paintTheme(theme);
+      });
+      wipe = change;
+      change.ready.then(() => page.animate(
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${reach}px at ${x}px ${y}px)`] },
+        { duration: 650, easing: 'cubic-bezier(.65, 0, .35, 1)', pseudoElement: '::view-transition-new(root)' }
+      )).catch(() => { /* A newer change took over. */ });
+      change.finished.catch(() => {}).then(() => {
+        if (wipe === change) page.classList.remove('theme-wipe');
+      });
+    } else {
+      page.classList.add('theme-fade');
+      paintTheme(theme);
+      setTimeout(() => page.classList.remove('theme-fade'), 300);
+    }
+  }
+
+  function openThemes(isOpen) {
+    themeMenu.hidden = !isOpen;
+    themeButton.setAttribute('aria-expanded', isOpen);
+    if (isOpen) {
+      setMenu(false);
+      themeItems[Object.keys(THEMES).indexOf(themeChoice)].focus({ preventScroll: true });
+    }
+  }
+  themeButton.addEventListener('click', () => openThemes(themeMenu.hidden));
+  themeMenu.addEventListener('keydown', (event) => {
+    const now = themeItems.indexOf(document.activeElement);
+    const count = themeItems.length;
+    const next = {
+      ArrowDown: (now + 1) % count, ArrowUp: (now - 1 + count) % count, Home: 0, End: count - 1
+    }[event.key];
+    if (next !== undefined) {
+      event.preventDefault();
+      themeItems[next].focus();
+    } else if (event.key === 'Escape') {
+      openThemes(false);
+      themeButton.focus();
+    } else if (event.key === 'Tab') {
+      openThemes(false);
+    }
+  });
+  document.addEventListener('pointerdown', (event) => {
+    if (!themeMenu.hidden && !$('theme').contains(event.target)) openThemes(false);
+  });
+  systemDark.addEventListener('change', () => { if (themeChoice === 'system') applyTheme(); });
+  applyTheme();
 
   /* ---------- Start ---------- */
 

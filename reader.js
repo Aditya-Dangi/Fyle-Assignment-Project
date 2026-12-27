@@ -51,17 +51,17 @@
     const { GENERAL, readByWords, weigh } = window.FyleDrafts;
     const { toVectors, known, loud, quiet } = await load(onProgress || (() => {}));
     const [vector] = await toVectors([brief]);
-    const ranked = known
-      .map(({ trade, vectors }) => ({ trade, score: Math.max(...vectors.map((v) => dot(vector, v))) }))
-      .sort((a, b) => b.score - a.score);
     // An exact word is good evidence too, so it settles close calls.
     const words = readByWords(brief);
-    const total = ({ trade, score }) => score + (trade === words.trade ? Math.min(0.2, weigh(words.found) * 0.12) : 0);
-    const best = ranked.reduce((a, b) => (total(b) > total(a) ? b : a));
+    const bonus = (trade) => (trade === words.trade ? Math.min(0.2, weigh(words.found) * 0.12) : 0);
+    const ranked = known
+      .map(({ trade, vectors }) => ({ trade, score: Math.max(...vectors.map((v) => dot(vector, v))) + bonus(trade) }))
+      .sort((a, b) => b.score - a.score);
+    const [best] = ranked;
     const mood = dot(vector, loud) - dot(vector, quiet);
     return {
       by: 'model',
-      trade: total(best) >= UNSURE ? best.trade : GENERAL,
+      trade: best.score >= UNSURE ? best.trade : GENERAL,
       ranked: ranked.slice(0, 3),
       loud: Math.min(1, Math.max(0, 0.45 + mood * 4))
     };

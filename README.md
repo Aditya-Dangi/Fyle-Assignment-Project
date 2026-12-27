@@ -12,6 +12,7 @@ Fyle is a concept studio. The example businesses are made up.
 - **How it works.** The visitor's own draft goes from blueprint to words to design to finished site as they scroll.
 - **What you get.** The same draft as a search result, a chat link and an enquiry in an inbox, plus this page's real load time.
 - **Start a project.** Pick services and send the request with the draft attached. The form posts to Getform.
+- **Themes.** Light, Dark, Beige, Brown, Nordic, Contrast, or follow the device. Each one recolours the whole site, folders included. Drafts keep their own colours.
 
 ## The AI reader
 
